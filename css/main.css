@@ -525,6 +525,14 @@ section {
     margin-top: 50px;
 }
 
+.projects-confidentiality-note {
+    margin: 28px 0 0;
+    color: #94a3b8;
+    font-style: italic;
+    line-height: 1.7;
+    text-align: center;
+}
+
 .project-card-link {
     display: block;
     color: inherit;
